@@ -5,7 +5,7 @@ recursive directory copy на С аналог `shutil.copytree` из питон�
 ## сборка
 
 ```bash
-gcc -O2 -Wall -Wextra -o copytree copytree.c
+gcc -O2 -Wall -Wextra -o copytree capitri.c
 ```
 
 ## запуск
